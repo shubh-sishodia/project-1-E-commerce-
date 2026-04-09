@@ -1,0 +1,1809 @@
+
+
+#here{
+
+ height: 60px;
+ width: 100%;
+ /* background-color:#553A2E; */
+ background-image: url(images/Silver\ Surfer.jpeg);
+ background-size: cover;
+
+position: fixed;
+display: flex;
+flex-direction: row;
+z-index: 1000;
+
+
+}
+
+
+ #her {
+    color: aliceblue;
+    margin-left: 25px;
+    display: flex;
+    position: relative;
+    align-items: center;
+    margin-top: 5px;
+    width: 50px;
+    font-size: 36px;
+    
+}
+.her{
+    margin-top: 5px;
+    color: aliceblue;
+
+}
+ 
+
+
+
+#him {
+    color: aliceblue;
+    font-size: 14px;         /* Slightly larger for visibility */
+    display: flex;
+    flex-direction: column;  /* Stack vertically */
+    align-items: flex-start; /* Align to left */
+    margin-left: 30px;
+    margin-top: 0px;
+}
+
+#he {
+    color: aliceblue;
+    font-size: 20px;
+    position: relative;
+    margin-left: 0;          /* Align with parent text */
+    margin-top: 2px;         /* Less space between lines */
+}
+
+#the{
+display: flex;
+flex-direction: row;
+justify-content: baseline;
+margin-top: 10px;
+margin-left: 20px;
+overflow:hidden;
+z-index: auto;
+
+}
+
+
+select{
+height:42px;
+width: 40px; 
+border-top-left-radius: 5px;
+border-bottom-left-radius: 5px;
+
+}
+
+#shubh{
+    height: 35px;
+    width: 620px;
+    background-color: aliceblue;
+    
+    
+}
+
+#hello{
+border-radius: 100px;
+height: 40px;
+width: 40px;
+}
+#kunal{
+height: 35px;
+width: 620px;
+
+}
+
+
+
+#she{
+background-color: rgb(255, 162, 0);
+color: aliceblue;
+height: 41px;
+width: 40px;
+margin-left: 7px;
+border-top-right-radius: 5px;
+border-bottom-right-radius: 5px;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+
+#oh{
+color: aliceblue;
+margin-top: 10px;
+margin-left: 10px;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.one{
+font-size: 13px;
+}
+.two{
+font-size: 15px;
+
+}
+
+
+#ohh{
+color: aliceblue;
+margin-top: 10px;
+margin-left: 20px;
+}
+ 
+#hey{
+    margin-top: 10px;
+    margin-left: 40px;
+    color: aliceblue;
+}
+
+.hey{
+
+    font-size:35px;
+  
+}
+
+.hello{
+    font-size:20px;
+}
+
+
+#run {
+    color: aliceblue;
+    font-size: 36px;   /* Add this line to set icon size */
+    height: 100px;
+    width: 50px;
+    margin-top: 10px;
+    margin-left: 0px;
+}
+.run{
+    height: 100px;
+    width: 40px;
+    color: aliceblue;
+}
+
+#settings {
+    color: aliceblue;
+    font-size: 36px;   /* Add this line to set icon size */
+    height: 100px;
+    width: 50px;
+    margin-top: 10px;
+    margin-left: 40px;
+      
+  }
+
+
+.settings{
+    height: 70px;
+    width: 40px;
+    color: aliceblue;
+   
+}
+
+
+#setting{
+  
+  height: 400px;
+  width: 300px;
+  background-color: #171717;
+  /* display: flex; */
+  border-radius: 20px;
+  margin-right: 20px;
+  margin-top: 20px;
+  font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  
+   display:none;
+    z-index: 1000;
+  
+} 
+
+
+#inacc{
+  
+  margin-right: 50px;
+ 
+}
+
+
+#acc{
+  color: aliceblue;
+  font: bolder;
+  font-size: 20px;
+  height: 20px;
+
+  margin-left: 10px;
+  margin-top:40px;
+  
+}
+
+#acc:hover{
+  border-color: #E5E4E2;
+  border-style:solid;
+
+}
+
+#modeselection{
+margin-top: 100px;
+margin-right: 300px;
+
+
+
+} 
+
+
+
+/* #modehover{
+  background-color: #A89F91;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 50px;
+  width: 100px;
+margin-top: 100px;
+margin-right: 300px;
+
+
+}
+
+
+#modehover:hover{
+
+} */
+
+
+#car{
+  display: flex;
+  margin-right: 50px;
+}
+
+
+
+
+#cart{
+  color: aliceblue;
+  font: 300;
+font-size: 20px;
+display: flex;
+  height: 20px;
+  /* width: 400px; */
+  margin-top:50px;
+margin-left: 10px;
+}
+
+
+#cart:hover{
+  border-color: #E5E4E2;
+  border-style:solid;
+
+}
+
+#cus{
+  margin-right: 50px;
+
+}
+
+#ser{
+  color: aliceblue;
+  font: 300;
+  font-size: 20px;
+    height: 20px;
+  /* width: 400px; */
+ margin-top:50px;
+ margin-left: 10px;
+}
+
+
+#ser:hover{
+  border-color: #E5E4E2;
+  border-style:solid;
+
+}
+
+
+
+#theme{
+margin-right: 50px;
+
+}
+
+
+#mode{
+  color: aliceblue;
+  font: 300;
+  font-size: 20px;
+  height: 20px;
+ margin-top: 50px;
+margin-left: 10px;
+}
+
+
+#mode:hover{
+  border-color: #E5E4E2;
+  border-style:solid;
+
+}
+
+
+#or{
+display: flex;
+margin-right: 50px;
+}
+
+
+#oder{
+    color: aliceblue;
+  font: 300;
+  font-size: 20px;
+  height: 20px;
+  display: flex;
+ margin-top: 50px;
+ margin-left: 10px;
+
+}
+
+
+
+
+#oder:hover{
+  border-color: #E5E4E2;
+  border-style:solid;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color:rgb(44, 44, 44) ;
+
+}
+
+#id{
+background-color:#282828;
+height: 39px;
+width: 100%; 
+margin-top: 6px;
+display: flex;
+position: relative;
+align-content: center;
+align-self: center;
+justify-content: space-evenly;
+
+
+
+}
+
+
+.id{
+
+    display: flex;
+  font-weight: bold;
+    justify-content: space-evenly;
+    align-content: center;
+    color: aliceblue;    
+    background-color: #232f3e;
+    font-size: smaller;
+    margin-left: 0px;
+   
+}
+.y{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: 9px;
+
+}
+
+.id:hover {
+    border: 2px solid #fff;         
+   
+    cursor: pointer;
+    transition: border 0s, 
+}
+.u{
+    margin-left: 5px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+}
+
+#a{
+    color: #fff;
+    flex-direction: row;
+    gap: 10px;
+    margin-left: 10px;
+    font-weight: bold;
+    font-size: smaller;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#a:hover{
+     border: 2px solid #fff;         
+   
+    cursor: pointer;
+    transition: border 0s,
+}
+
+#F{
+    color: #fff;
+    margin-top: 10px;
+   
+    
+}
+
+.t{
+font-size: smaller;
+color: aliceblue;
+display: flex;
+font-weight: bold;
+
+
+}
+
+#t{
+display: flex;
+margin-top: 10px;
+}
+
+#t:hover{
+
+      border: 2px solid #fff;         
+   
+    cursor: pointer;
+    transition: border 0s,
+}
+
+.r{
+color: #fff;
+font-size: smaller;
+font-weight: bold;
+}
+
+
+#r{
+
+display: flex;
+justify-content: center;
+align-items: center;
+margin-top: 10px;
+
+}
+.r:hover{
+
+      border: 2px solid #fff;         
+   
+    cursor: pointer;
+    transition: border 0s,
+}
+
+
+.s{
+    color: aliceblue;
+    font-size: smaller;
+    font-weight: bold;
+    justify-content: center;
+    align-items: center;
+
+}
+
+#s{
+margin-top: 10px;
+}
+
+.s:hover{
+
+      border: 2px solid #fff;         
+   
+    cursor: pointer;
+    transition: border 0s,
+}
+
+.b{
+color: aliceblue;
+font-weight: bold;
+font-size: samller;
+
+}
+
+#b{
+
+margin-top: 10px;
+}
+
+.b:hover{
+    
+      border: 2px solid #fff;         
+   
+    cursor: pointer;
+    transition: border 0s,
+}
+
+
+.c{
+color: aliceblue;
+font-weight: bold;
+font-size: smaller;
+margin-top: 10px;
+
+}
+
+
+#c{
+
+margin-top: 10px;
+
+
+}
+
+.c:hover{
+ border: 2px solid #fff;         
+   
+    cursor: pointer;
+    transition: border 0s,
+
+}
+
+
+.d{
+color: aliceblue;
+font-weight: bold;
+font-size: smaller;
+margin-top: 10px;
+
+}
+
+#d{
+
+margin-top: 10px;
+
+}
+
+
+.d:hover{
+
+
+border: 2px solid #fff;         
+   
+    cursor: pointer;
+    transition: border 0s,
+}
+
+
+.e{
+
+color: aliceblue;
+font-weight: bold;
+font-size: smaller;
+margin-top: 10px;
+}
+
+#e{
+
+margin-top: 10px;
+}
+
+.e:hover{
+border: 2px solid #fff;         
+    cursor: pointer;
+    transition: border 0s,
+}
+
+.g{
+color: aliceblue;
+font-weight: bold;
+font-size: smaller;
+margin-top: 10px;
+}
+
+
+#g{
+margin-top: 10px;
+}
+ 
+.g:hover{
+
+border: 2px solid #fff;         
+   
+    cursor: pointer;
+    transition: border 0s,
+}
+
+.i{
+color: aliceblue;
+font-weight: bold;
+font-size: smaller;
+margin-top: 10px;
+}
+
+
+#i{
+margin-top: 10px;
+}
+ 
+.i:hover{
+
+border: 2px solid #fff;         
+   
+    cursor: pointer;
+    transition: border 0s,
+}
+
+.j{
+color: aliceblue;
+font-weight: bold;
+font-size: smaller;
+margin-top: 10px;
+}
+
+
+#j{
+margin-top: 10px;
+}
+ 
+.j:hover{
+
+border: 2px solid #fff;         
+   
+    cursor: pointer;
+    transition: border 0s,
+}
+
+.k{
+color: aliceblue;
+font-weight: bold;
+font-size: smaller;
+margin-top: 10px;
+}
+
+
+#k{
+margin-top: 10px;
+}
+ 
+.k:hover{
+
+border: 2px solid #fff;         
+   
+    cursor: pointer;
+    transition: border 0s,
+}
+
+.l{
+color: aliceblue;
+font-weight: bold;
+font-size: smaller;
+margin-top: 10px;
+}
+
+
+#l{
+margin-top: 10px;
+}
+ 
+.l:hover{
+
+border: 2px solid #fff;         
+   
+    cursor: pointer;
+    transition: border 0s,
+}
+
+
+
+.ihi {
+    display:flex;
+    height: 300px;
+    width: 100%;
+background-image: url(images/snitch.jpeg);
+
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+
+
+.main {
+    display: flex;
+    flex-direction: row;
+justify-content: space-evenly;
+}
+
+
+
+
+
+
+
+
+.you{
+background-color:#1F1F1F ;
+height: 100px;
+width: 290px;
+margin-left: 20px;
+font-size: 36px;
+color:#CD7F32;
+font-weight: 900;
+font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+
+}
+
+
+
+
+.mon {
+    height: 300px;
+    width: 250px;
+    background-color:#1F1F1F;
+    margin-top: px;
+    margin-left: 20px;
+    font-size:xx-large;
+    font-weight: 900;
+    
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* 2 columns */
+    grid-template-rows: 1fr 1fr;    /* 2 rows */
+    gap: 5px;                      /* space between boxes */
+    padding: 20px; 
+    border-color: #333333;
+}
+
+
+
+
+    /* keys */
+    
+
+#mon{
+    background-color: #0f1111;
+    height: 120px;
+    width: 100px;
+    background-image: url(images/key_5.jpg);
+ background-size: contain;      /* Show the whole image */
+    background-repeat:contain;
+    background-position: center; 
+color: #E6E6E6;
+
+
+    
+}
+
+#mon:hover {
+ border-color: #000000;
+  transform: scale(1.02);  
+    
+}
+#tue{
+     background-color: #0f1111;
+    height: 120px;
+    width: 100px;
+   background-image: url(images/key_2.jpg);
+   background-size: cover;
+   background-repeat: no-repeat;
+background-position: center;
+
+}
+#tue:hover {
+ border-color: #000000;
+  transform: scale(1.02);  
+    
+}
+#thu{
+  background-color: #0f1111;
+    height: 150px;
+    width: 100px;
+    margin-right: 50px;
+ background-image: url(images/key_7.jpg);
+background-size: cover;
+background-repeat: no-repeat;
+background-position: -0px;
+    background-position-x: -80px;
+}
+#thu:hover {
+ border-color: #000000;
+  transform: scale(1.02);  
+    
+}
+
+#fri{
+      background-color: #0f1111;
+    height:150px;
+    width: 100px;
+   background-image: url(images/key_10.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+  #fri:hover {
+ border-color: #000000;
+  transform: scale(1.02);  
+    
+}
+
+/* games */
+
+
+
+
+
+#jan{
+    background-color: #0f1111;
+    height: 120px;
+    width: 100px;
+    background-image: url(images/PS_1.avif);
+    
+  background-size:cover;
+    background-repeat: no-repeat;
+background-position: center;
+}
+
+#jan:hover {
+ border-color: #000000;
+  transform: scale(1.02);  
+    
+}
+
+
+
+
+
+
+
+#feb{
+     background-color: #0f1111;
+    height: 120px;
+    width: 100px;
+   background-image: url(images/PS_7.jpg);
+   background-size: cover;
+}
+
+#feb:hover {
+ border-color: #000000;
+  transform: scale(1.02);  
+    
+}
+
+
+#mar{
+  background-color: #0f1111;
+    height: 150px;
+    width: 100px;
+    margin-right: 50px;
+ background-image: url(images/PS_3.avif);
+background-size: cover;
+}
+
+#mar:hover {
+ border-color: #000000;
+  transform: scale(1.02);  
+    
+}
+
+
+#apr{
+      background-color: #0f1111;
+    height: 150px;
+    width: 100px;
+   background-image: url(images/ps_2.avif);
+    background-size: cover;
+}
+
+
+#apr:hover {
+ border-color: #000000;
+  transform: scale(1.02);  
+    
+}
+
+
+
+
+
+/* perfumes */
+
+
+
+
+
+
+#may{
+    background-color: #0f1111;
+    height: 120px;
+    width: 100px;
+    background-image: url(images/per_6.jpg);
+    
+  background-size:cover;
+  background-repeat: no-repeat;
+background-position: center;
+    
+}
+
+#may:hover {
+ border-color: #000000;
+  transform: scale(1.02);  
+    
+}
+
+
+#june{
+     background-color: #0f1111;
+    height: 120px;
+    width: 100px;
+   background-image: url(images/per_3.jpg);
+   background-size: cover;
+   background-repeat: no-repeat;
+background-position: center;
+}
+
+#june:hover {
+ border-color: #000000;
+  transform: scale(1.02);  
+    
+}
+
+
+#july{
+  background-color: #0f1111;
+    height: 150px;
+    width: 100px;
+    margin-right: 50px;
+ background-image: url(images/per.jpeg);
+background-size: cover;
+background-repeat: no-repeat;
+background-position: center;
+}
+
+
+#july:hover {
+ border-color: #000000;
+  transform: scale(1.02);  
+    
+}
+
+
+#aug{
+      background-color: #0f1111;
+    height: 150px;
+    width: 100px;
+   background-image: url(images/per_2.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+
+
+#aug:hover {
+ border-color: #000000;
+  transform: scale(1.02);  
+    
+}
+
+
+
+
+
+
+
+
+
+/* action figures */
+
+
+
+#sep{
+    background-color: #0f1111;
+    height: 120px;
+    width: 100px;
+    background-image: url(images/ACTION.jpg);
+    
+  background-size:cover;
+    background-repeat: no-repeat;
+background-position: center;
+}
+
+#sep:hover {
+ border-color: #000000;
+  transform: scale(1.02);  
+    
+}
+
+#oct{
+     background-color: #0f1111;
+    height: 120px;
+    width: 100px;
+   background-image: url(images/ACTION_1.avif);
+   background-size: cover;
+   background-repeat: no-repeat;
+background-position: center;
+}
+#oct:hover {
+ border-color: #000000;
+  transform: scale(1.02);  
+    
+}
+#nov{
+  background-color: #0f1111;
+    height: 150px;
+    width: 100px;
+    margin-right: 50px;
+ background-image: url(images/ACTION_2.avif);
+background-size: cover;
+background-repeat: no-repeat;
+background-position: center;
+}
+#nov:hover {
+ border-color: #000000;
+  transform: scale(1.02);  
+    
+}
+
+#dec{
+      background-color: #0f1111;
+    height: 150px;
+    width: 100px;
+   background-image: url(images/ACTION_5.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+background-position: center;
+}
+
+#dec:hover {
+ border-color: #000000;
+  transform: scale(1.02);  
+    
+}
+
+.there{
+
+    display: flex;
+    flex-direction: row;
+   justify-content: space-evenly;
+}
+
+
+
+
+
+
+
+
+
+
+/* AIRBUDS */
+
+
+
+#jack{
+    background-color: #0f1111;
+    height: 120px;
+    width: 100px;
+    background-image: url(images/AIRBUDS_1.avif);
+ background-size: contain;      /* Show the whole image */
+    background-repeat:contain;
+    background-position: center; 
+background-position: center;
+    
+}
+#jack:hover {
+ border-color: #000000;
+  transform: scale(1.02);  
+    
+}
+
+#jhon{
+     background-color: #0f1111;
+    height: 120px;
+    width: 100px;
+   background-image: url(images/AIRBUDS_2.avif);
+   background-size: cover;
+   background-repeat: no-repeat;
+background-position: center;
+}
+#jhon:hover {
+ border-color: #000000;
+  transform: scale(1.02);  
+    
+}
+
+#roman{
+  background-color: #0f1111;
+    height: 150px;
+    width: 100px;
+    margin-right: 50px;
+ background-image: url(images/AIRBUDS_3.avif);
+background-size: cover;
+background-repeat: no-repeat;
+background-position: center;
+}
+#roman:hover {
+ border-color: #000000;
+  transform: scale(1.02);  
+    
+}
+
+#brook{
+      background-color: #0f1111;
+    height:150px;
+    width: 100px;
+   background-image: url(images/AIRBUDS_4.avif);
+    background-size: cover;
+    background-repeat: no-repeat;
+background-position: center;
+}
+
+  #brook:hover {
+ border-color: #000000;
+  transform: scale(1.02);  
+    
+}
+/* HELETS
+ */
+
+
+
+
+
+#banana{
+    background-color: #0f1111;
+    height: 120px;
+    width: 100px;
+    background-image: url(images/BIKES_1.avif);
+    
+  background-size:cover;
+  background-repeat: no-repeat;
+background-position: center;
+    
+}
+
+#banana:hover {
+ border-color: #000000;
+  transform: scale(1.02);  
+    
+}
+#apple{
+     background-color: #0f1111;
+    height: 120px;
+    width: 100px;
+   background-image: url(images/BIKES_5.avif);
+   background-size: cover;
+}
+#banana:hover {
+ border-color: #000000;
+  transform: scale(1.02);  
+    
+}
+#mango{
+  background-color: #0f1111;
+    height: 150px;
+    width: 100px;
+    margin-right: 50px;
+ background-image: url(images/BIKES_3.avif);
+background-size: cover;
+}
+#mango:hover {
+ border-color: #000000;
+  transform: scale(1.02);  
+    
+}
+#peach{
+      background-color: #0f1111;
+    height: 150px;
+    width: 100px;
+   background-image: url(images/bike.jpg);
+    background-size: cover;
+}
+#peach:hover {
+ border-color: #000000;
+  transform: scale(1.02);  
+    
+}
+
+
+
+
+
+
+/* NIKE */
+
+
+
+
+
+
+#levi{
+    background-color: #0f1111;
+    height: 120px;
+    width: 100px;
+    background-image: url(images/NIKE_5.avif);
+    
+  background-size:cover;
+    
+}
+#levi:hover {
+ border-color: #000000;
+  transform: scale(1.02);  
+    
+}
+
+#eren{
+     background-color: #0f1111;
+    height: 120px;
+    width: 100px;
+   background-image: url(images/NIKE_5.jpg);
+   background-size: cover;
+   background-repeat: no-repeat;
+background-position: center;
+}
+#eren:hover {
+ border-color: #000000;
+  transform: scale(1.02);  
+    
+}
+#mikasa{
+  background-color: #0f1111;
+    height: 150px;
+    width: 100px;
+    margin-right: 50px;
+ background-image: url(images/NIKE__1.jpg);
+background-size: cover;
+background-repeat: no-repeat;
+background-position: center;
+}
+#mikasa:hover {
+ border-color: #000000;
+  transform: scale(1.02);  
+    
+}
+
+#armin{
+      background-color: #0f1111;
+    height: 150px;
+    width: 100px;
+   background-image: url(images/NIKE_1.avif);
+    background-size: cover;
+    background-repeat: no-repeat;
+background-position: center;
+}
+
+#armin:hover {
+ border-color: #000000;
+  transform: scale(1.02);  
+}
+
+
+
+
+
+/* mobile cases */
+
+
+
+
+
+
+
+
+
+
+#naruto{
+    background-color: #0f1111;
+    height: 120px;
+    width: 100px;
+    background-image: url(images/bags.jpg);
+    
+  background-size:cover;
+    background-position: center;
+}
+
+#naruto:hover {
+ border-color: #000000;
+  transform: scale(1.02);  
+}
+
+#sasuke{
+     background-color: #0f1111;
+    height: 120px;
+    width: 100px;
+   background-image: url(images/bags_1.jpg);
+   background-size: cover;
+   background-position: center;
+}
+#sasuke:hover {
+ border-color: #000000;
+  transform: scale(1.02);  
+}
+
+
+#sakura{
+  background-color: #0f1111;
+    height: 150px;
+    width: 100px;
+    margin-right: 50px;
+ background-image: url(images/bags_2.jpg);
+background-size: cover;
+background-position: center;
+}
+#sakura:hover {
+ border-color: #000000;
+  transform: scale(1.02);  
+}
+
+
+#jiraya{
+      background-color: #0f1111;
+    height: 150px;
+    width: 100px;
+   background-image: url(images/bags_3.jpg);
+    background-size: cover;
+    background-position:center
+}
+
+#jiraya:hover {
+ border-color: #000000;
+  transform: scale(1.02);  
+}
+
+             
+
+
+
+
+
+
+
+
+
+
+
+.Pain {
+    width: 100%;
+    background-color: #0f1111;
+    padding: 0px 0 20px 0;
+    box-sizing: border-box;
+    margin-top: 0px;
+}
+
+
+#yun {
+    text-align: center;
+    color: #CD7F32;
+    font-size: 50px;
+    font-weight: bold;
+    margin-bottom: 30px; 
+   
+   box-shadow:  1px 5px 10px 10px #CD7F32;
+}
+
+
+.row {
+    display: flex;
+    flex-direction: row;
+    justify-content: center; /* center the row horizontally */
+    gap: 20px;               /* space between boxes */
+}
+
+#bun {
+    width: 200px;
+    height: 200px;
+    background-color: #232f3e;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    font-size: 24px;
+    font-weight: bold;
+    margin-left: 25px;
+  background-image: url(images/slot_5.jpg);
+    background-size: cover;
+      background-position: center;
+}
+#bun:hover {
+ border-color: #000000;
+  transform: scale(1.02);  
+}
+
+
+ #sun{
+    width: 200px;
+    height: 200px;
+    background-color: #232f3e;
+    color: #fff;
+    display: flex;
+
+
+    border-radius: 20px;
+    font-size: 24px;
+    font-weight: bold;
+    margin-left: 25px;
+      background-image: url(images/slot_1.jpg);
+    background-size: cover;
+      background-position: center;
+}
+#sun:hover {
+ border-color: #000000;
+  transform: scale(1.02);  
+}
+
+ #nun{
+    width: 200px;
+    height: 200px;
+    background-color: #232f3e;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    font-size: 24px;
+    font-weight: bold;
+    margin-left: 25px;
+       background-image: url(images/slot_2.jpg);
+    background-size: cover;
+      background-position: center;
+    
+}
+#nun:hover {
+ border-color: #000000;
+  transform: scale(1.02);  
+}
+
+  #fun{
+    width: 200px;
+    height: 200px;
+    background-color: #232f3e;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    font-size: 24px;
+    font-weight: bold;
+    margin-left: 25px;
+      background-image: url(images/slot_7.jpg);
+    background-size: cover;
+      background-position: center;
+ }
+ #fun:hover {
+ border-color: #000000;
+  transform: scale(1.02);  
+}
+
+ #hun{
+    width: 200px;
+    height: 200px;
+    background-color: #232f3e;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    font-size: 24px;
+    font-weight: bold;
+    margin-left: 25px;
+      background-image: url(images/slot_6.jpg);
+    background-size: cover;
+      background-position: center;
+} 
+
+#hun:hover {
+ border-color: #000000;
+  transform: scale(1.02);  
+}
+
+ .io{
+ height: 100px;
+ width: 100%;
+ margin-top: 10px;
+ /* background-color: #0f1111; */
+ border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+    font-weight: 900;
+    font-size: 70px;
+    
+    justify-content: center;
+    display: flex;
+    text-align: center;
+    
+
+ }
+
+/* #oye{
+  margin-top: 10px;
+  
+}
+ */
+ #oye {
+    color: #000000;
+     background: #232f3e; 
+     padding: 20px 40px;
+    border: 2px solid #E5E4E2;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 70px;
+    font-weight: bold;
+    /* box-shadow: 0 0 20px 4px #fff, 0 0 40px 8px #1de9b6 inset; */
+    box-shadow: inset 0 0 20px #1A1A1A;
+
+color: #8B5E3C;
+background-color: #1A1A1A;
+
+
+
+     /* transition: box-shadow 0.3s;  */
+     transition: box-shadow 0 0 12px #E5E4E2;
+     text-shadow: 0 0 6px #D4AF37, 0 0 3px #E5E4E2;
+ }  
+
+ 
+
+ /* #oye:hover { */
+  
+  
+
+ /* color: #E5E4E2;
+background-color: #2D2D2D; 
+ color: #8B5E3C;
+background-color: #1A1A1A; 
+ background: linear-gradient(90deg, #D4AF37, #E5E4E2);
+color: #1A1A1A;  */
+
+
+
+
+/* }  */
+
+ /* #1de9b6 inset; */
+
+
+
+
+ .mun{
+  height: 400px;
+  width: 100%;
+display: flex;
+position: relative;
+background-color: #2D1B0E;
+   border-top-right-radius: 20px; 
+    border-bottom-right-radius: 20px;
+
+
+justify-content: center;
+align-items: center;
+ 
+
+}  
+.uun{
+/* background-color:#1C1C1C ; */
+/* background-color: #1B1F23; */
+/* background-color: #1C2321;  */
+/* background-color: #362B26 ; */
+background-color: #A89F91 ;
+
+height: 100%;
+width: 400px;
+
+background-size: cover;
+background-position: center;
+display: flex;
+flex-direction: row;
+justify-content: center;
+  font-size: xx-large;
+   font-family: 'Playfair Display', serif;
+   margin-top: 0px;
+   text-emphasis-color: #362B26;
+     border: 2px solid #362B26;
+} 
+
+.uun:hover{
+  box-shadow: 0 4px 24px 0 #362B26, 0 0 12px #362B26 inset;
+  border: 2px solid #362B26;
+
+  transition: box-shadow 0.3s, border 0.3s, 
+}
+
+
+.hun{
+ height: 400px;
+ width: 40%;
+/* background-color: #1A1A1A; */
+    position: relative;
+    overflow: hidden; 
+ color: #0f1111;
+    z-index: 9;
+
+  display: flex;
+  justify-content: center;
+  background-color: #2D1B0E; 
+   color: #E5E4E2;
+  ;
+  background-image: url(images/watch_1.jpg);
+  background-size: cover;
+  background-position: center;
+    border: 2px solid #362B26;
+ 
+
+}
+.where {
+  background-size: cover;
+  background-position: center;
+}
+
+
+.where {
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.tun {
+    width: 40%;
+    height: 100%;
+    /* background: #D4AF37;
+    color: #CD7F32; */
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+     font-size: xx-large;
+  display: flex;
+  justify-content: center;
+  background-color: #1A1A1A;
+  color: #E5E4E2;
+  font-family: 'Playfair Display', serif;
+    background-image: url(images/watch\ wood\ \(2\).jpg);
+  background-size: cover;
+  background-position: center;
+    border-top: 2px solid #362B26;
+ 
+}
+/* .gold-btn {
+  background: transparent;
+  border: 2px solid #D4AF37;
+  color: #D4AF37;
+  padding: 10px 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.gold-btn:hover {
+  background-color: #D4AF37;
+  color: #1A1A1A;
+  box-shadow: 0 0 12px #D4AF37;
+} */
+
+
+
+.tun {
+    transition: transform 0.5s ease;
+    transform: translateX(0);
+}
+
+.hun:hover + .tun{
+    transform: translateX(252px);
+}
+
+
+
+
+
+
+
+
+
+/* background-color: #1C2321; */ 
+/* background-color: #362B26 ; */
+
+
+.footer{
+height: 300px;
+width: 100%;
+background-color: #1C2321;
+margin-top: 250px;
+font-size: 20px;
+color: #E5E4E2;
+display: flex;
+
+
+
+}
+
+
+.vertical{
+  
+  width: 100%;
+border-right: #A89F91;
+display: flex;
+flex-wrap: wrap;
+
+}
+
+.section_1{
+  margin-left: 40px;
+
+}
+
+.section_2{
+  margin-left: 40px;
+  
+}
+  
+#span_1{
+margin-left: 40px;
+
+
+}
+
+.section_3{
+  margin-left: 40px;
+}
+ 
+
+.tune{
+  margin-left: 40px;
+  margin-top: 70px;
+}
+
+
+
+.section_5{
+  margin-top: 50px;
+  margin-left: 80px;
+}
+
+
+
+
+
+
+
+
+

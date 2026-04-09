@@ -1,0 +1,116 @@
+ body{
+  /* background-image: url(images/background\ img_8.jpg); */
+  background-color: rgb(0, 0, 0);
+    display: flex;
+  text-align: center;
+justify-content: center;
+
+ }
+
+
+
+.rolex{
+/* align-items: center; */
+  background-color: rgba(35, 35, 35, 0.1);
+  border: 1px solid rgba(120, 181, 222, 0.774);
+  border-radius: 15px;
+  box-shadow: 10px 10px 10px 10px rgba(128, 128, 128, 0.066);
+  color: white;
+  display: flex;
+  /* font-size: clamp(12px, 3vw, 2rem); */
+  /* font-weight: 300;
+  letter-spacing: .375ch; */
+  /* justify-content: center; */
+  height: 80vh;
+  margin: auto;
+  position: relative;
+  text-transform: uppercase;
+  width: 75vw;
+  margin-top: 60px;
+
+
+
+animation: drop 1s ;
+}
+
+  @keyframes drop {
+    0%{
+      transform: translateY(-2000px);
+    }
+    100%{
+      transform: translateY(10px);
+    }
+  }
+
+
+
+
+
+
+
+#section1{
+  height: 30vw;
+  width: 20vw;
+  /* background-color: grey; */
+  /* background: transparent; */
+  backdrop-filter: blur(1px);
+  background-image: url(images/watch\ black_R_Nero_AI_Background_Remover.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  /* border:  solid white; */
+  color: #fff;
+  display: flex;
+  margin-bottom: 1vw;
+  margin-right: 55vw;
+  /* animation-direction:  2s inherit; */
+  animation: slidein 2s forwards;
+text-emphasis: none;}
+
+/* Add the missing keyframes for the slidein animation */
+@keyframes slidein {
+  from {
+    transform: translateX(1300px);
+  }
+  to {
+    transform: translateX(0px);
+  }
+}
+
+#section1-text{
+  font-size: 2.5vw;
+  /* display: flex;
+  justify-content: center;
+  text-align: center; */
+  color: white;
+  font-weight: bolder;
+  margin-left: 30vw;
+  margin-top: 5vw;
+  text-shadow: #fff 0px 0px 5px, #fff 0px 0px 5px, #fff 0px 0px 5px, #fff 0px 0px 5px;
+}
+
+
+#section1-text2{
+  font-size: 2vw;
+  /* display: flex;
+  justify-content: center;
+  text-align: center; */
+  color: white;
+  font-weight: 400;
+  margin-top: 15vw;
+  margin-left: -40vw;
+  font-weight: bolder;
+  text-shadow: #0f00de 0px 0px 10px, #00d66f89 0px 0px 10px, #6b1bdbe0 0px 0px 10px, #0f03fa5d 0px 0px 10px;
+}
+
+
+#section1-text3{
+
+  color: white;
+  font-weight: 400;
+  margin-top: 30vw;
+  margin-left: -40vw;
+  font-weight: bolder;
+  font-size: 2vw;
+  text-shadow: #0f00de 0px 0px 10px, #00d66f89 0px 0px 10px, #6b1bdbe0 0px 0px 10px, #0f03fa5d 0px 0px 10px;
+
+}

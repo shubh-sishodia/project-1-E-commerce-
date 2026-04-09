@@ -1,0 +1,109 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #553A2E;
+    background-image: url(images/login1.jpg);
+    background-size: cover;
+}
+
+
+
+
+
+.signin{
+
+    display: flex; 
+    margin-top:200px;
+    justify-content: center;
+    height: 400px;
+    width: 400px;
+    background-color: grey;
+    border-radius: 30px;
+
+
+}
+
+
+
+
+#custom{ 
+     display: flex;
+    justify-content: center;
+        margin-right: 100px; 
+
+    
+   
+}
+
+.email{
+    margin-right: 50px;
+}
+
+
+
+
+#email{
+display: flex;
+margin-right: 100px; 
+font-size: 120%;
+}
+
+
+#iD{
+    
+    display: flex;
+    justify-content: flex-start;
+    align-content: flex-start;
+    margin-right: 200px;
+    margin-top: 50px;
+    font-size: xx-large;
+    font-weight: bolder;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+
+#id{
+    
+    display: flex;
+    justify-content: flex-start;
+    align-content: flex-start;
+    margin-right: 200px;
+    margin-top: 50px;
+      font-size: xx-large;
+        font-weight: bolder;
+        font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+
+
+.password{
+  display: flex;
+  
+
+}
+
+#password{ 
+  display: flex;
+font-size: 120%;
+}
+
+.head{
+    display: block;
+   margin-bottom: 100px;
+}
+
+
+.button{
+display: flex;
+justify-content: flex-end;
+margin-bottom: 200px;
+border-radius: 20px;
+font-size: x-large;
+border: 4px solid #000000;
+color: #ffffff;
+background-color: grey;
+
+} 

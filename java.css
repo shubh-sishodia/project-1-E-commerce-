@@ -1,0 +1,54 @@
+body{
+    background-color: #136F63;
+    color: azure;
+    text-align: center;
+
+    justify-items: center;
+}
+
+
+
+#box{
+    height: 500px;
+    width: 500px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 120px;
+    margin-left: 33vw;
+    margin-top: 0px;
+}
+
+.tun{
+  height: 150px;
+  width: 150px;
+  background-color: #7A5C61;
+  border-radius: 20px;
+  color: white;
+  font-size: 100px;
+  
+}
+
+button{
+   /* background-color: black; */
+   border-radius: 20px;
+   /* border-color: black; */
+   border: solid 5px black;
+   height: 50px;
+   width: 200px;
+}
+
+#winner{
+   
+   border-radius: 20px;
+  font-weight: 900;
+  font-size: 20px;
+   border: solid 5px black;
+   height: 50px;
+   width: 400px;
+   display: hidden;
+   justify-content: center;
+   align-items: center;
+   margin-left : 33vw;
+}
+

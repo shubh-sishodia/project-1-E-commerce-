@@ -1,0 +1,165 @@
+body {
+    display: flex;
+    justify-content: center;  /* Center .vline horizontally */
+    align-items: center;      /* Center .vline vertically */
+    height: 100vh;
+    margin: 0;
+}
+
+.vline {
+    height: 100vh;
+    width: 2px;
+    background-color: black;
+    margin-left: 400px;
+}
+
+.Cart {
+    position: fixed;
+    right: 0;
+    top: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    /* justify-content: flex-end; */
+    align-items: flex-end;
+    gap: 30px;
+    padding-right: 100px;
+    margin-top: 50px;
+  
+}
+
+#Cart{
+    display: flex;
+    font-size: 40px;
+    border: black solid 2px;
+    border-radius: 20px;
+      width: 135px ;
+      justify-content: center;
+}
+
+
+.JAVA{
+    position:fixed;
+    right:0;
+      top:0 ;
+        margin-top: 150px;
+    margin-right : 100px;
+  
+}
+
+#CS{
+    display: flex;
+    font-size: 40px;
+    border: black solid 2px;
+    border-radius: 20px;
+}
+ 
+
+
+
+.RETURN{
+    position:fixed;
+    right:0;
+      top:0 ;
+        margin-top: 150px;
+    margin-right : 100px;
+  
+}
+
+#RETURN{
+    display: flex;
+    font-size: 40px;
+    border: black solid 2px;
+    border-radius: 20px;
+}
+
+
+
+
+
+
+.wishlist{
+    position:fixed;
+    right:0;
+      top:0 ;
+        margin-top: 750px;
+    margin-right : 100px;
+  
+}
+
+#wishlist{
+    display: flex;
+    font-size: 40px;
+    border: black solid 2px;
+    border-radius: 20px;
+}
+
+
+
+
+
+
+.coupens{
+    position:fixed;
+    right:0;
+        margin-top: 250px;
+    margin-right : 100px;
+    top:0 ;
+}
+
+#coupens{
+    display: flex;
+    font-size: 40px;
+    border: black solid 2px;
+    border-radius: 20px;
+}
+
+
+.roncash{
+    position:fixed;
+    right:0;
+        margin-top: 350px;
+    margin-right : 100px;
+    top:0 ;
+}
+
+#roncash{
+    display: flex;
+    font-size: 40px;
+    border: black solid 2px;
+    border-radius: 20px;
+}
+
+
+.membership{
+    position:fixed;
+    right:0;
+        margin-top: 450px;
+    margin-right : 100px;
+    top:0 ;
+}
+
+#membership{
+    display: flex;
+    font-size: 40px;
+    border: black solid 2px;
+    border-radius: 20px;
+}
+
+
+
+.security{
+    position:fixed;
+    right:0;
+        margin-top: 550px;
+    margin-right : 100px;
+    top:0 ;
+}
+
+#security{
+    display: flex;
+    font-size: 40px;
+    border: black solid 2px;
+    border-radius: 20px;
+}
+
